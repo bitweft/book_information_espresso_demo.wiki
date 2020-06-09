@@ -1,3 +1,10 @@
-This wiki is to help us learn some fundamentals of testing with Espresso. It will help us get started with writing some Espresso tests using a demo book_information app. It will also help us understand some important Android concepts that will help us in writing better tests.
+This wiki is to help us learn some fundamentals of testing with Espresso using a demo `book_information` app. It will also help us understand some important Android concepts that will help us in writing better tests.
 
 Note: This is more like a starter kit and not a complete documentation of Espresso.
+
+If you are looking to getting started with Espresso test, it is best to follow the pages in the order of the content below.
+
+## Table of Content:
+[Details of the Book Information Demo App](https://github.com/bitweft/book_information_espresso_demo/wiki/Details-of-Book-Information-Demo-App)  
+[Details of API used in the Book Information Demo App](https://github.com/bitweft/book_information_espresso_demo/wiki/Details-of-APIs-used-for-Demo-App)  
+
