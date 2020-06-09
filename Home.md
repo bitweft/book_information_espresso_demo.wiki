@@ -9,3 +9,4 @@ If you are looking to getting started with Espresso test, it is best to follow t
 [Details of API used in the Book Information Demo App](https://github.com/bitweft/book_information_espresso_demo/wiki/Details-of-APIs-used-for-Demo-App)  
 [Android Basic Directory Structure](https://github.com/bitweft/book_information_espresso_demo/wiki/Android-Basic-Directory-Structure)  
 [Android Concept: Activities and Layouts](https://github.com/bitweft/book_information_espresso_demo/wiki/Android-Concepts:-Activities-and-Layouts)  
+[Activity and Layout for Home Page of the Book Information Demo App](https://github.com/bitweft/book_information_espresso_demo/wiki/Activity-and-Layout-for-the-%E2%80%9CHome-Page%E2%80%9D-of-Demo-App)  
