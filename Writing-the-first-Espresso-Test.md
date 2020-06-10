@@ -96,3 +96,5 @@ class HomeActivityTest {
 
 Great! We’ve written our first Espresso test.
 Now, run the test and check if it passes.
+
+You can check [this link](https://github.com/bitweft/book_information_espresso_demo/wiki/Running-Tests) to understand how to run the tests.
