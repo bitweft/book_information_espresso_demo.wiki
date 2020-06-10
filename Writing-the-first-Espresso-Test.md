@@ -66,3 +66,33 @@ Let us understand this in greater detail.
 ### check(ViewAssertion)
 * This is to perform certain assertions on the selected element (view)
 * Example to check if the search button is enabled: `onView(withId(R.id.search_books_button)).check(matches(isEnabled()))`
+
+## Finding Locators
+In order to get the ViewMatcher which is used to find the view element (onView()), we will need to understand how to get those locators.
+
+* First option to get the locators is from the layout file. For example, we know that the Home Activity uses a layout called activity_home.xml. We can open this file and get the locator.
+* Other option is to use Monitor or any other hierarchy capturing tool, to get the element locators from there.
+
+## Our First Espresso Test
+* Let us write a test to check that the search book button is not enabled when the app is launched.
+* We will use `onView` to find the search_books_button
+* We will use `check(matches(not(isEnabled())))` to assert that the button is not enabled
+* The complete test class will look like this:
+```
+@RunWith(AndroidJUnit4ClassRunner::class)
+@LargeTest
+class HomeActivityTest {
+
+    @get:Rule
+    val activityRule = ActivityTestRule(HomeActivity::class.java, true, true)
+
+    @Test
+    fun checkSearchButtonIsDisabledOnLaunch() {
+        onView(withId(R.id.search_books)).check(matches(not(isEnabled())))
+    }
+
+}
+```
+
+Great! We’ve written our first Espresso test.
+Now, run the test and check if it passes.
